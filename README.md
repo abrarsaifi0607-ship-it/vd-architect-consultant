@@ -27,3 +27,7 @@ Each of the 10 service cards includes its own relevant illustrative image. Image
 
 ## Luxury service gallery
 The Services section includes a separate architectural image for each of the ten service cards. Images are loaded from Unsplash and therefore require an internet connection. These are illustrative reference images, not photographs of completed client projects.
+
+
+## Compact visual refinement
+The Services gallery now uses smaller image tiles, compact numbering, and a distinct small symbol for each service. The Google Maps preview has also been reduced in size. The original blue-and-white theme is unchanged.
