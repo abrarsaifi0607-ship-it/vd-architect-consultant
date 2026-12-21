@@ -76,3 +76,15 @@ body{background:var(--paper);color:var(--ink)}
 .address-link strong{display:inline-block;margin-top:8px;font-size:10px;letter-spacing:1.2px;text-transform:uppercase}
 .footer-tagline{color:#174ea6;font-size:10px;letter-spacing:1px}
 @media(max-width:800px){.map-preview{height:220px}.footer-tagline{width:100%;order:5}}
+
+/* Full About, Vision & Mission content supplied by the business owner */
+.about-full .intro-side p{margin:0 0 18px;line-height:1.9}
+.service-grid-all{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.service-grid-all .service-card{min-height:155px}
+.service-grid-all .service-card h3{max-width:340px;line-height:1.35}
+.vision-mission{padding-top:100px;padding-bottom:100px}
+.vision-mission h2{max-width:850px;font-size:clamp(30px,4vw,54px);line-height:1.12;margin:18px auto}
+.vision-mission>p:not(.overline){max-width:760px;margin:0 auto;line-height:1.8}
+.vm-divider{width:72px;height:1px;background:rgba(255,255,255,.45);margin:58px auto}
+.footer-tagline{color:#174ea6;font-size:10px;letter-spacing:1px}
+@media(max-width:800px){.service-grid-all{grid-template-columns:1fr}.vision-mission{padding-top:72px;padding-bottom:72px}}

@@ -15,3 +15,7 @@ The address link opens the Google Maps share link supplied by the owner. The emb
 Upload/replace the four website files in the GitHub repository root, then deploy the latest commit on Render. Keep the Google Search Console verification HTML file in the repository root; do not delete it.
 
 Forms use FormSubmit and may require first-time email activation. Test form delivery before relying on it. Resume attachment delivery should also be tested.
+
+
+## About content update
+The homepage About section now contains the business profile, founder guidance, full ten-service list, Vision, Mission, and the supplied brand promise. The contact address links to the Google Maps share URL supplied by the owner, with an embedded address map preview. Verify the map pin after deployment.
