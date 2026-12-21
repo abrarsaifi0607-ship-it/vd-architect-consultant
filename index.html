@@ -19,7 +19,7 @@
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav">
       <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
-      <a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#contact" class="nav-cta">Get a Quote <span>↗</span></a>
     </nav>
   </header>
 
@@ -82,10 +82,35 @@
       <div><div class="section-kicker">04 — GET IN TOUCH</div><h2>Have a space<br>in <em>mind?</em></h2><p class="contact-copy">Tell us a little about your project. We'd love to hear what you're imagining.</p></div>
       <div class="contact-details">
         <p class="overline">START A CONVERSATION</p>
-        <a class="contact-email" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com ↗</a>
-        <p class="detail-label">PHONE / WHATSAPP</p><a href="tel:+910000000000">+91 XXXXX XXXXX</a>
-        <p class="detail-label">LOCATION</p><span>Your City, India</span>
-        <p class="small-note">Replace the sample contact details with your real business information before publishing.</p>
+        <a class="contact-email" href="mailto:virusingh5566.vs@gmail.com">virusingh5566.vs@gmail.com ↗</a>
+        <p class="detail-label">PHONE / WHATSAPP</p>
+        <a href="tel:+919571114803">+91 95711 14803</a>
+        <p><a class="whatsapp-link" href="https://wa.me/919571114803" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></p>
+        <p class="detail-label">ADDRESS</p>
+        <a class="address-link" href="https://www.google.com/maps/search/?api=1&amp;query=Subhas+Park+Road%2C+Sindhi+Colony%2C+Dungarpur%2C+Rajasthan%2C+India" target="_blank" rel="noopener">Subhas Park Road, Sindhi Colony,<br>Dungarpur, Rajasthan, India ↗</a>
+        <form class="inquiry-form" action="https://formsubmit.co/virusingh5566.vs@gmail.com" method="POST">
+          <h3>Send a Project Inquiry</h3>
+          <input type="hidden" name="_subject" value="New website inquiry — VD Architect &amp; Consultant">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <label for="customer-name">Your Name</label>
+          <input id="customer-name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="customer-email">Email Address</label>
+          <input id="customer-email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="customer-phone">Mobile Number</label>
+          <input id="customer-phone" name="phone" type="tel" placeholder="Your contact number" required>
+          <label for="service">Service Required</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Architecture</option><option>Interior Design</option><option>Consultancy</option><option>Other</option>
+          </select>
+          <label for="project-location">Project Location</label>
+          <input id="project-location" name="project_location" type="text" placeholder="City / area">
+          <label for="message">Your Requirement</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          <button class="button button-primary" type="submit">Submit Inquiry <span>↗</span></button>
+          <p class="form-note">Your inquiry will be sent to our business email. First-time email verification is required to activate form delivery.</p>
+        </form>
       </div>
     </section>
   </main>

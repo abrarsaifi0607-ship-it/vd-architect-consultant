@@ -1,17 +1,19 @@
 # VD Architect & Consultant — Website
 
-A responsive one-page architecture and interior design website with a premium black-and-gold visual style.
+Responsive architecture and interior design website with a blue-and-white theme.
+
+## Contact details configured
+- Email: virusingh5566.vs@gmail.com
+- Phone / WhatsApp: +91 95711 14803
+- Address: Subhas Park Road, Sindhi Colony, Dungarpur, Rajasthan, India
+
+## Customer inquiry form
+The inquiry form posts to FormSubmit and forwards submissions to the business email. On the first real submission, FormSubmit sends an activation/confirmation email to the business inbox. Open that email and confirm the activation before expecting customer inquiries to be delivered.
 
 ## Files
-- `index.html` — page content
-- `styles.css` — layout, responsive styling and colors
+- `index.html` — page content and inquiry form
+- `styles.css` — responsive layout and blue/white theme
 - `script.js` — mobile navigation and current year
 
-## Before publishing
-Replace the sample email, phone number and city in `index.html` with the real business contact details. Replace the sample project panels/images with your actual project photographs and descriptions.
-
-## Preview locally
-Open `index.html` in a browser. The Google Fonts and sample project photography require an internet connection.
-
-## Publish on GitHub + Render
-Upload the contents of this folder (not the ZIP itself) to your GitHub repository. On Render, create a **Static Site** connected to that repository. Use `.` as the Publish Directory; no build command is required.
+## Deploy
+Upload these four files to the root of the GitHub repository and let Render redeploy the Static Site. Publish Directory: `.`. No build command is needed.
