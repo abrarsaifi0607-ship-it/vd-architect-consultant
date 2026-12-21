@@ -17,3 +17,7 @@ The inquiry form posts to FormSubmit and forwards submissions to the business em
 
 ## Deploy
 Upload these four files to the root of the GitHub repository and let Render redeploy the Static Site. Publish Directory: `.`. No build command is needed.
+
+
+## Careers and resume submissions
+The Careers section accepts PDF/DOC/DOCX resumes (up to 10 MB) and submits them through FormSubmit to the business email. The recipient may need to complete FormSubmit first-time email activation. Keep the Google Search Console verification HTML file in the repository root.
