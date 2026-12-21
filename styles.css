@@ -4,21 +4,29 @@
 .contact-details{min-width:0}.contact-details .contact-email{color:#1d4ed8;overflow-wrap:anywhere}.contact-details>a:not(.contact-email),.contact-details>span{color:#334155}.whatsapp-link,.address-link{color:#1d4ed8!important;display:inline-block;margin-top:8px;line-height:1.8}.inquiry-form{margin-top:42px;padding:28px;background:#fff;border:1px solid #dbeafe;box-shadow:0 14px 40px rgba(30,64,175,.08);border-radius:8px}.inquiry-form h3{font-family:'Playfair Display',serif;font-size:28px;font-weight:500;color:#102a43;margin:0 0 22px}.inquiry-form label{display:block;font-size:11px;font-weight:700;color:#334155;margin:15px 0 7px}.inquiry-form input,.inquiry-form select,.inquiry-form textarea{width:100%;padding:13px 14px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fbff;color:#102a43;font:inherit;font-size:13px}.inquiry-form input:focus,.inquiry-form select:focus,.inquiry-form textarea:focus{outline:2px solid #93c5fd;border-color:#1d4ed8}.inquiry-form textarea{resize:vertical}.button-primary{margin-top:20px;border:0;background:#1d4ed8;color:#fff;cursor:pointer}.button-primary:hover{background:#1e40af}.form-note{font-size:10px;line-height:1.7;color:#64748b;margin:16px 0 0}.footer{background:#f1f7ff}.footer .brand-name{color:#102a43}.footer>a:last-child{color:#1d4ed8}.statement{background:#dbeafe;color:#102a43}.statement .overline{color:#1e3a8a}.statement h2 em{color:#1d4ed8}.button-outline{border-color:#1d4ed8;color:#1d4ed8}.button-outline:hover{background:#1d4ed8;color:#fff}
 
 
-/* Premium black, ivory and champagne-gold luxury direction */
-:root{--ink:#171714;--ink-soft:#24231f;--ivory:#f4f0e8;--paper:#ebe5d9;--gold:#b99a5b;--gold-light:#d8c18e;--muted:#817b70;--line:rgba(185,154,91,.32)}
-body{background:var(--ivory);color:var(--ink)}
-.site-header{background:rgba(20,20,18,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-.brand-mark{border-color:var(--gold);color:var(--gold-light)}
-.brand-name{color:var(--ivory)}.brand-name small{color:#b8b0a1}
-.nav{color:#e7dfd1}.nav a:hover,.line-link:hover{color:var(--gold-light)}.nav-cta{border-color:var(--gold);color:var(--gold-light)}
-.hero{background:#171714}.hero-image{filter:brightness(.43) saturate(.72)}.hero-shade{background:linear-gradient(90deg,rgba(12,12,11,.9),rgba(12,12,11,.56) 55%,rgba(12,12,11,.1))}
-.eyebrow,.overline,.section-kicker{color:var(--gold-light)}.eyebrow span,.hero-note i{background:var(--gold)}.hero h1 em{color:var(--gold-light)}.button-gold{background:var(--gold);color:#171714}.button-gold:hover{background:var(--gold-light)}.text-link span{color:var(--gold-light)}
-.intro{background:var(--ivory)}.intro h2 em,.section h2 em{color:#9a7a3e}.intro-side p,.section-heading>p,.contact-copy{color:var(--muted)}.line-link{border-color:var(--gold);color:#8c6c32}
-.services{background:#e9e2d5}.service-grid{border-color:var(--line)}.service-card+.service-card{border-color:var(--line)}.service-number,.service-icon{color:#9a7a3e}.service-card p{color:#716b61}.service-card a{color:#8c6c32}
-.projects{background:var(--ivory)}.project:before{background:linear-gradient(0deg,rgba(13,13,12,.84),rgba(13,13,12,.08))}.project{outline:1px solid rgba(185,154,91,.24);outline-offset:-1px}
-.statement{background:#1b1a17;color:var(--ivory)}.statement .overline{color:var(--gold-light)}.statement h2 em{color:var(--gold-light)}.button-outline{border-color:var(--gold);color:var(--gold-light)}.button-outline:hover{background:var(--gold);color:#171714}
-.contact{background:#e9e2d5}.contact-email{color:#8c6c32}.contact-details>a:not(.contact-email),.contact-details>span{color:#49443b}.whatsapp-link,.address-link{color:#8c6c32!important}
-.inquiry-form,.career-form{background:#f9f6ef;border:1px solid var(--line);box-shadow:0 18px 55px rgba(45,36,20,.08);border-radius:2px}.inquiry-form input,.inquiry-form select,.inquiry-form textarea,.career-form input,.career-form select,.career-form textarea{background:#fffdf8;border:1px solid #d8cfbf;color:var(--ink);border-radius:2px}.inquiry-form input:focus,.inquiry-form select:focus,.inquiry-form textarea:focus,.career-form input:focus,.career-form select:focus,.career-form textarea:focus{outline:2px solid rgba(185,154,91,.35);border-color:var(--gold)}.inquiry-form h3,.career-form h3{color:var(--ink)}.button-primary{background:#9a7a3e;color:#fff}.button-primary:hover{background:#765b2c}
-.careers{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start;background:#1b1a17;color:var(--ivory)}.careers .section-kicker{margin-bottom:42px}.careers .overline{margin:0 0 18px}.careers h2{font-size:clamp(42px,5vw,66px);line-height:1.1;margin:0 0 24px}.careers h2 em{color:var(--gold-light)}.careers-copy{max-width:490px;color:#c2bbae;font-size:13px;line-height:2}.careers-note{display:flex;gap:18px;align-items:flex-start;border-top:1px solid var(--line);margin-top:38px;padding-top:20px;max-width:450px}.careers-note span{color:var(--gold-light);font-size:11px;letter-spacing:2px}.careers-note p{margin:0;color:#d5cbbb;font-size:12px;line-height:1.8}.career-form{padding:32px;color:var(--ink)}.career-form h3{font:500 29px 'Playfair Display',serif;margin:0 0 7px}.career-form-subtitle{color:var(--muted);font-size:12px;margin:0 0 22px}.career-form label{display:block;font-size:11px;font-weight:700;color:#4e493f;margin:15px 0 7px}.career-form input,.career-form select,.career-form textarea{width:100%;padding:13px 14px;font:inherit;font-size:13px}.career-form textarea{resize:vertical}.career-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.optional-label{float:right;color:#948a78;font-weight:400;font-size:10px}.resume-input{padding:10px!important;font-size:11px!important}.career-form .button-primary{margin-top:20px;border:0;cursor:pointer}.footer{background:#171714;border-color:var(--line);color:#b8b0a1}.footer .brand-name{color:var(--ivory)}.footer .brand-mark{color:var(--gold-light);border-color:var(--gold)}.footer>a:last-child{color:var(--gold-light)}
-@media(max-width:800px){.site-header{background:rgba(20,20,18,.98)}.nav{background:#24231f}.careers{grid-template-columns:1fr;gap:35px}.careers .section-kicker{margin-bottom:28px}.career-form{padding:24px}}
+
+
+/* Careers section — matching the original blue-and-white theme */
+.careers{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start;background:#eaf2ff;color:#102a43}
+.careers .section-kicker{margin-bottom:42px;color:#1d4ed8}
+.careers .overline{margin:0 0 18px;color:#1d4ed8}
+.careers h2{font-size:clamp(42px,5vw,66px);line-height:1.1;margin:0 0 24px;color:#102a43}
+.careers h2 em{color:#1d4ed8}
+.careers-copy{max-width:490px;color:#64748b;font-size:13px;line-height:2}
+.careers-note{display:flex;gap:18px;align-items:flex-start;border-top:1px solid #cbd5e1;margin-top:38px;padding-top:20px;max-width:450px}
+.careers-note span{color:#1d4ed8;font-size:11px;letter-spacing:2px}
+.careers-note p{margin:0;color:#475569;font-size:12px;line-height:1.8}
+.career-form{padding:32px;background:#fff;border:1px solid #dbeafe;box-shadow:0 14px 40px rgba(30,64,175,.08);border-radius:8px;color:#102a43}
+.career-form h3{font:500 29px 'Playfair Display',serif;color:#102a43;margin:0 0 7px}
+.career-form-subtitle{color:#64748b;font-size:12px;margin:0 0 22px}
+.career-form label{display:block;font-size:11px;font-weight:700;color:#334155;margin:15px 0 7px}
+.career-form input,.career-form select,.career-form textarea{width:100%;padding:13px 14px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fbff;color:#102a43;font:inherit;font-size:13px}
+.career-form input:focus,.career-form select:focus,.career-form textarea:focus{outline:2px solid #93c5fd;border-color:#1d4ed8}
+.career-form textarea{resize:vertical}
+.career-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.optional-label{float:right;color:#64748b;font-weight:400;font-size:10px}
+.resume-input{padding:10px!important;font-size:11px!important}
+.career-form .button-primary{margin-top:20px;border:0;background:#1d4ed8;color:#fff;cursor:pointer}
+.career-form .button-primary:hover{background:#1e40af}
+@media(max-width:800px){.careers{grid-template-columns:1fr;gap:35px}.careers .section-kicker{margin-bottom:28px}.career-form{padding:24px}}
 @media(max-width:480px){.career-fields{grid-template-columns:1fr;gap:0}.optional-label{float:none;display:block;margin-top:4px}}
