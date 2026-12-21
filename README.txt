@@ -1,19 +1,17 @@
-VD Architect & Consultant — Google SEO files
+FULL WEBSITE REDESIGN — VD ARCHITECT & CONSULTANT
 
-Files:
-1. sitemap.xml — lists the homepage and the separate careers page for search engines.
-2. robots.txt — allows search-engine crawlers and points them to the sitemap.
+This is a full homepage redesign inspired by the reference site's overall architecture-firm structure:
+top contact strip, navigation, full-width hero, company introduction, service highlights, projects,
+team/commitment-style content, vision/mission, contact inquiry form, location map and footer.
 
-How to add them:
-1. Open your GitHub repository: abrarsaifi0607-ship-it/vd-architect-consultant
-2. Choose Add file → Upload files.
-3. Upload BOTH sitemap.xml and robots.txt into the repository's main/root folder
-   (the same folder where index.html is located).
-4. Commit the changes.
-5. In Render, deploy the latest commit.
-6. In Google Search Console, open Sitemaps and submit: sitemap.xml
+Your supplied VD Architect & Consultant business details, Dungarpur address, phone, email,
+10 services, Er. Virendra Singh Gehlot attribution, and blue/white brand direction are retained.
+Project gallery images are illustrative reference imagery, not represented as completed client work.
 
-Important:
-- Keep the existing Google verification HTML file in the repository. Do not delete it.
-- These files help Google discover your pages; they do not guarantee indexing or a
-  particular search position. Google decides when and whether to index the pages.
+Upload these files into the GitHub repository root and replace same-named files:
+index.html, styles.css, script.js, careers.html, sitemap.xml, robots.txt.
+Do NOT delete the Google Search Console verification HTML file already in your repository.
+Then commit changes and deploy the latest commit in Render.
+
+The contact form uses FormSubmit. First-time email verification may be required before messages
+are delivered. External image URLs and Google Fonts require internet access.
