@@ -19,3 +19,11 @@ Forms use FormSubmit and may require first-time email activation. Test form deli
 
 ## About content update
 The homepage About section now contains the business profile, founder guidance, full ten-service list, Vision, Mission, and the supplied brand promise. The contact address links to the Google Maps share URL supplied by the owner, with an embedded address map preview. Verify the map pin after deployment.
+
+
+## Service gallery
+Each of the 10 service cards includes its own relevant illustrative image. Images are loaded from Unsplash and require an internet connection. They are illustrative visuals, not representations of completed client projects.
+
+
+## Luxury service gallery
+The Services section includes a separate architectural image for each of the ten service cards. Images are loaded from Unsplash and therefore require an internet connection. These are illustrative reference images, not photographs of completed client projects.
