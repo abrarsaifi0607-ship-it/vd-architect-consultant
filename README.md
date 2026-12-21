@@ -1,33 +1,22 @@
-# VD Architect & Consultant Website
+VD Architect & Consultant — Reference-inspired Contact Page Update
 
-Premium blue-and-white static website for VD Architect & Consultant, Dungarpur, Rajasthan.
+This update adds a dedicated contact.html page inspired by the layout structure of the
+reference contact page, while retaining VD Architect & Consultant's own blue-and-white
+visual identity and supplied business details.
 
-## Included
-- `index.html` — main website with the supplied About, Vision, Mission, all ten services, contact details, inquiry form, Google Maps link and embedded map preview.
-- `styles.css` — responsive blue-and-white styling.
-- `script.js` — navigation behavior and footer year.
-- `careers.html` — separate Careers page with resume upload form.
+Included:
+- index.html (Contact and Get a Quote navigation now open contact.html)
+- contact.html (dedicated contact page with inquiry form, business details and map)
+- styles.css (existing site styles plus responsive contact-page styles)
+- script.js
+- careers.html
+- sitemap.xml (now includes homepage, contact page and careers page)
+- robots.txt
 
-## Google Maps
-The address link opens the Google Maps share link supplied by the owner. The embedded map preview searches for Subhas Park Road, Sindhi Colony, Dungarpur, Rajasthan 314001. Please verify that the pin is the exact business location after deployment.
+Upload all files to the repository root, replacing same-named files when prompted.
+Keep the existing Google Search Console verification HTML file in the repository.
+Then commit changes and deploy the latest commit on Render.
 
-## Deployment
-Upload/replace the four website files in the GitHub repository root, then deploy the latest commit on Render. Keep the Google Search Console verification HTML file in the repository root; do not delete it.
-
-Forms use FormSubmit and may require first-time email activation. Test form delivery before relying on it. Resume attachment delivery should also be tested.
-
-
-## About content update
-The homepage About section now contains the business profile, founder guidance, full ten-service list, Vision, Mission, and the supplied brand promise. The contact address links to the Google Maps share URL supplied by the owner, with an embedded address map preview. Verify the map pin after deployment.
-
-
-## Service gallery
-Each of the 10 service cards includes its own relevant illustrative image. Images are loaded from Unsplash and require an internet connection. They are illustrative visuals, not representations of completed client projects.
-
-
-## Luxury service gallery
-The Services section includes a separate architectural image for each of the ten service cards. Images are loaded from Unsplash and therefore require an internet connection. These are illustrative reference images, not photographs of completed client projects.
-
-
-## Compact visual refinement
-The Services gallery now uses smaller image tiles, compact numbering, and a distinct small symbol for each service. The Google Maps preview has also been reduced in size. The original blue-and-white theme is unchanged.
+FormSubmit note: first-time email verification may be required before inquiry emails are
+delivered. The map preview is based on the supplied Dungarpur address; the Google Maps
+button opens the exact share link supplied by the business owner.
