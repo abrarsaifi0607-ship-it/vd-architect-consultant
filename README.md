@@ -1,17 +1,17 @@
-# VD Architect & Consultant — Premium Blue & White
+# VD Architect & Consultant Website
 
-Static responsive business website with:
-- Premium royal-blue, white and soft-ice palette
-- Architecture and interior photography sourced from Unsplash (internet required)
-- About, Services, Selected Work, Careers and Contact sections
-- Customer inquiry form and careers resume upload form
-- WhatsApp, phone, email and map links
+Premium blue-and-white static website for VD Architect & Consultant, Dungarpur, Rajasthan.
 
-## Deploy
-Upload `index.html`, `styles.css`, `script.js`, and `README.md` to the root of the GitHub repository. Keep any Google Search Console verification HTML file in the repository root. Render Static Site settings: Build Command blank; Publish Directory `.`.
+## Included
+- `index.html` — main website with the supplied About, Vision, Mission, all ten services, contact details, inquiry form, Google Maps link and embedded map preview.
+- `styles.css` — responsive blue-and-white styling.
+- `script.js` — navigation behavior and footer year.
+- `careers.html` — separate Careers page with resume upload form.
 
-## Form delivery
-Forms use FormSubmit and may require first-time email activation. Resume attachment delivery depends on the form provider's current limits and activation. Test with a non-sensitive sample file before advertising hiring.
+## Google Maps
+The address link opens the Google Maps share link supplied by the owner. The embedded map preview searches for Subhas Park Road, Sindhi Colony, Dungarpur, Rajasthan 314001. Please verify that the pin is the exact business location after deployment.
 
-## Images
-The portfolio images are illustrative reference imagery, not verified completed projects by VD Architect & Consultant.
+## Deployment
+Upload/replace the four website files in the GitHub repository root, then deploy the latest commit on Render. Keep the Google Search Console verification HTML file in the repository root; do not delete it.
+
+Forms use FormSubmit and may require first-time email activation. Test form delivery before relying on it. Resume attachment delivery should also be tested.
