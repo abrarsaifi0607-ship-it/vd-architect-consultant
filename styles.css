@@ -205,3 +205,13 @@ body.vd-logo-intro-active{overflow:hidden}
  .marquee-group span{font-size:10px;letter-spacing:1.5px}
 }
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+/* Dedicated About page — retain the site's existing navy, ivory and champagne palette */
+.page-hero{position:relative;overflow:hidden;padding:105px 0 92px;background:radial-gradient(ellipse at 78% 35%,rgba(213,177,124,.16),transparent 35%),linear-gradient(120deg,#091b2e,#102d50 65%,#0b2036);color:#fff}
+.page-hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(213,177,124,.24);pointer-events:none}
+.page-hero .wrap{position:relative;z-index:1}
+.page-hero h1{font:500 clamp(48px,6vw,76px)/1.08 "Playfair Display",serif;margin:20px 0;color:#f4ead8}
+.page-hero h1 em{color:#d5b477;font-weight:500}
+.page-hero p:last-child{color:#d4bd96;font-size:13px;letter-spacing:.5px}
+.about-page .intro{padding-top:70px}
+@media(max-width:650px){.page-hero{padding:75px 0 65px}.page-hero h1{font-size:48px}}
