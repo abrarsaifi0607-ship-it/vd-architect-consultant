@@ -14,6 +14,6 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
   document.body.classList.remove('vd-logo-intro-active');
   window.setTimeout(()=>splash.remove(),750);
  }
- window.setTimeout(reveal,3600);
+ window.setTimeout(reveal,4600);
  splash.addEventListener('click',reveal,{once:true});
 })();
