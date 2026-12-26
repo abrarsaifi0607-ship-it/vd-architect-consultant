@@ -38,3 +38,53 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
   window.open(url,'_blank','noopener,noreferrer');
  });
 })();
+
+
+/* VD Style Finder: turn visitor preferences into a clear WhatsApp brief. */
+(function(){
+ const form=document.getElementById('vd-style-finder-form');
+ const result=document.getElementById('vd-style-finder-result');
+ if(!form||!result)return;
+ form.addEventListener('submit',function(event){
+  event.preventDefault();
+  const data=new FormData(form);
+  const brief=[
+   'Hello VD Architect & Consultant, I used the VD Style Finder and would like to discuss my project.',
+   '',
+   'Project: '+data.get('space'),
+   'Preferred design direction: '+data.get('style'),
+   'Current stage: '+data.get('stage'),
+   '',
+   'Please guide me on the next steps.'
+  ].join('\n');
+  const url='https://wa.me/919571114803?text='+encodeURIComponent(brief);
+  result.textContent='Your design brief is ready. WhatsApp will open so you can review and send it to our team.';
+  const popup=window.open(url,'_blank','noopener,noreferrer');
+  if(!popup) result.textContent='Your brief is ready, but the browser blocked the new tab. Please allow pop-ups and submit again.';
+ });
+})();
+
+/* Reading progress and a discreet back-to-top control. */
+(function(){
+ const progress=document.createElement('div');
+ progress.className='vd-scroll-progress';
+ progress.setAttribute('aria-hidden','true');
+ document.body.appendChild(progress);
+ const top=document.createElement('button');
+ top.className='vd-back-top';
+ top.type='button';
+ top.setAttribute('aria-label','Back to top');
+ top.title='Back to top';
+ top.textContent='↑';
+ document.body.appendChild(top);
+ function update(){
+  const max=document.documentElement.scrollHeight-window.innerHeight;
+  const pct=max>0?(window.scrollY/max)*100:0;
+  progress.style.width=Math.min(100,Math.max(0,pct))+'%';
+  top.classList.toggle('is-visible',window.scrollY>500);
+ }
+ window.addEventListener('scroll',update,{passive:true});
+ window.addEventListener('resize',update);
+ top.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+ update();
+})();
