@@ -67,3 +67,38 @@ body.vd-logo-intro-active{overflow:hidden}
 #vd-logo-intro .logo-name-sub b{color:#d9b77e;font-weight:600}
 #vd-logo-intro .intro-tagline{font:400 clamp(11px,1.5vw,16px) "DM Sans",sans-serif;letter-spacing:.02em;color:#d9e5ef;opacity:0;animation:vdLogoText .55s ease 1.55s forwards;text-align:center}
 @media(max-width:650px){#vd-logo-intro .logo-name-main{font-size:22px}#vd-logo-intro .logo-name-sub{font-size:16px}#vd-logo-intro .intro-tagline{font-size:11px}}
+
+/* Luxury editorial treatment for the VD brand reveal */
+#vd-logo-intro{
+ background:
+  radial-gradient(ellipse at 76% 45%,rgba(191,151,91,.18),transparent 35%),
+  radial-gradient(ellipse at 22% 18%,rgba(74,111,145,.22),transparent 38%),
+  linear-gradient(135deg,#080d16 0%,#101c2b 48%,#07111d 100%);
+}
+#vd-logo-intro:before{content:"";position:absolute;inset:22px;border:1px solid rgba(207,174,119,.32);pointer-events:none}
+#vd-logo-intro:after{content:"";position:absolute;inset:30px;border:1px solid rgba(255,255,255,.06);pointer-events:none}
+.intro-showcase{position:relative;z-index:1;gap:clamp(26px,6vw,86px);width:min(1050px,92vw)}
+.logo-intro-stage{filter:drop-shadow(0 20px 35px rgba(0,0,0,.5))}
+.logo-intro-stage img{filter:drop-shadow(0 18px 18px rgba(0,0,0,.48)) drop-shadow(0 0 26px rgba(213,177,124,.2));}
+.intro-house-stage{filter:drop-shadow(0 24px 28px rgba(0,0,0,.48))}
+.intro-house{filter:drop-shadow(0 22px 20px rgba(0,0,0,.55))}
+.house-front{background:linear-gradient(145deg,#fffaf0 0%,#d8c9b2 100%);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 0 28px rgba(130,91,47,.16),0 0 0 1px rgba(199,164,111,.25)}
+.house-side{background:linear-gradient(120deg,#c8d0d4 0%,#667b8d 100%);border:1px solid rgba(226,199,153,.7)}
+.house-roof{background:linear-gradient(145deg,#ead4a8 0%,#b98c50 46%,#705033 100%);filter:drop-shadow(0 9px 8px rgba(0,0,0,.5))}
+.house-window,.side-window{background:linear-gradient(135deg,#d9f0f5 0%,#6a9caf 42%,#18344a 100%);box-shadow:inset 0 0 12px rgba(255,255,255,.35),0 0 15px rgba(130,198,218,.25)}
+.house-door{background:linear-gradient(90deg,#392c24,#98704a 50%,#4b382b);border-color:#ead8b8}
+.house-base{background:linear-gradient(90deg,#86613b,#e3c58e,#86613b);box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.house-ground{background:radial-gradient(ellipse,rgba(207,174,119,.32),transparent 70%)}
+#vd-logo-intro .logo-full-name{position:relative;z-index:1;margin-top:2px;padding-top:18px;min-width:min(520px,82vw);border-top:1px solid rgba(207,174,119,.55)}
+#vd-logo-intro .logo-name-main{font-family:"Playfair Display",Georgia,serif;font-size:clamp(25px,3.2vw,38px);font-weight:500;letter-spacing:.32em;color:#f4ead8;text-shadow:0 3px 18px rgba(0,0,0,.35)}
+#vd-logo-intro .logo-name-sub{font-family:"Playfair Display",Georgia,serif;font-size:clamp(18px,2.4vw,28px);font-weight:400;letter-spacing:.22em;color:#e9dfcf}
+#vd-logo-intro .logo-name-sub b{color:#d5b477}
+#vd-logo-intro .intro-tagline{position:relative;z-index:1;margin-top:2px;color:#d4bd96;letter-spacing:.14em;font-size:clamp(10px,1.2vw,13px);text-transform:uppercase}
+@media(max-width:650px){
+ #vd-logo-intro:before{inset:12px}#vd-logo-intro:after{inset:18px}
+ .intro-showcase{gap:0}
+ #vd-logo-intro .logo-full-name{min-width:75vw;padding-top:12px}
+ #vd-logo-intro .logo-name-main{font-size:22px;letter-spacing:.24em}
+ #vd-logo-intro .logo-name-sub{font-size:16px;letter-spacing:.16em}
+ #vd-logo-intro .intro-tagline{font-size:9px;letter-spacing:.1em}
+}
