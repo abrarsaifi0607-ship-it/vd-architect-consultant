@@ -102,3 +102,7 @@ body.vd-logo-intro-active{overflow:hidden}
  #vd-logo-intro .logo-name-sub{font-size:16px;letter-spacing:.16em}
  #vd-logo-intro .intro-tagline{font-size:9px;letter-spacing:.1em}
 }
+
+/* Tighten the gap between the VD logo and the 3D house */
+#vd-logo-intro .intro-showcase{gap:clamp(8px,2vw,24px)}
+@media(max-width:650px){#vd-logo-intro .intro-showcase{gap:0}}
