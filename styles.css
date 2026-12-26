@@ -9,3 +9,13 @@
 /* Official VD logo mark */
 .logo-symbol,.brand-mark{display:block;width:50px;height:50px;object-fit:contain;border:0!important;background:transparent!important;letter-spacing:normal!important;color:transparent!important}
 .footer-logo .logo-symbol{width:48px;height:48px}
+
+
+/* Interactive 3D architectural hero */
+.hero{isolation:isolate}
+.hero-3d-wrap{position:absolute;z-index:2;right:2.5%;top:7%;width:54%;height:86%;min-height:420px;pointer-events:auto}
+#architecture3d{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#architecture3d:active{cursor:grabbing}
+.model-hint{position:absolute;right:7%;bottom:5%;color:#fff;background:#102d50a8;border:1px solid #d1ad7955;padding:10px 14px;font:700 8px "DM Sans",sans-serif;letter-spacing:2px;pointer-events:none}
+.hero-content{z-index:3;max-width:1180px}.hero-side{z-index:3}
+@media(max-width:720px){.hero{height:820px;min-height:820px}.hero-3d-wrap{top:auto;bottom:0;right:0;width:100%;height:43%;min-height:260px;opacity:.94}.hero-content{padding-top:75px}.hero h1{font-size:46px}.hero-note{margin-top:35px}.model-hint{bottom:3%;right:5%;font-size:7px}}
