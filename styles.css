@@ -138,3 +138,18 @@ body.vd-logo-intro-active{overflow:hidden}
  #vd-logo-intro .logo-intro-stage{margin-right:0}
  #vd-logo-intro .intro-house-stage{margin-left:0}
 }
+
+
+/* Premium moving services ribbon below the home hero */
+.service-marquee{position:relative;overflow:hidden;background:#0b2036;border-top:1px solid rgba(213,177,124,.35);border-bottom:1px solid rgba(213,177,124,.35);padding:21px 0}
+.service-marquee:before,.service-marquee:after{content:"";position:absolute;top:0;bottom:0;width:8%;z-index:2;pointer-events:none}
+.service-marquee:before{left:0;background:linear-gradient(90deg,#0b2036,transparent)}
+.service-marquee:after{right:0;background:linear-gradient(270deg,#0b2036,transparent)}
+.marquee-track{display:flex;width:max-content;animation:vdServiceMarquee 34s linear infinite}
+.marquee-group{display:flex;align-items:center;flex-shrink:0;gap:34px;padding-right:34px;white-space:nowrap}
+.marquee-group span{font:600 10px "DM Sans",sans-serif;letter-spacing:2.7px;color:#f1e8d8}
+.marquee-group i{font-style:normal;font-size:13px;color:#d5b17c}
+@keyframes vdServiceMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(hover:hover){.service-marquee:hover .marquee-track{animation-play-state:paused}}
+@media(max-width:650px){.service-marquee{padding:17px 0}.marquee-group{gap:23px;padding-right:23px}.marquee-group span{font-size:9px;letter-spacing:2px}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none;transform:none}.marquee-group[aria-hidden="true"]{display:none}}
