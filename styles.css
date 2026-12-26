@@ -59,3 +59,11 @@ body.vd-logo-intro-active{overflow:hidden}
 #vd-logo-intro .intro-tagline{font:500 9px "DM Sans",sans-serif;letter-spacing:2.5px;color:#c4d5e5;opacity:0;animation:vdLogoText .5s ease 1.6s forwards}
 @media(max-width:650px){.intro-showcase{flex-direction:column;gap:0}.logo-intro-stage{width:min(38vw,155px);flex-basis:auto}.intro-house-stage{width:92vw;height:220px;flex-basis:220px;transform:scale(.82);margin-top:-8px}.intro-house{transform:scale(.83) rotateY(-24deg) rotateX(3deg)}#vd-logo-intro p{font-size:9px;letter-spacing:2px}#vd-logo-intro .intro-tagline{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.logo-intro-stage img,.intro-house-stage,.intro-house{animation:none;opacity:1;transform:none}#vd-logo-intro p,#vd-logo-intro .intro-tagline{animation:none;opacity:1}}
+
+/* Full VD brand name and exact logo tagline */
+#vd-logo-intro .logo-full-name{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0;text-align:center;opacity:0;animation:vdLogoText .55s ease 1.2s forwards}
+#vd-logo-intro .logo-name-main{font-family:Georgia,serif;font-size:clamp(22px,3vw,34px);font-weight:600;letter-spacing:.25em;color:#f5f1e9}
+#vd-logo-intro .logo-name-sub{font-family:Georgia,serif;font-size:clamp(17px,2.4vw,27px);letter-spacing:.16em;color:#f5f1e9}
+#vd-logo-intro .logo-name-sub b{color:#d9b77e;font-weight:600}
+#vd-logo-intro .intro-tagline{font:400 clamp(11px,1.5vw,16px) "DM Sans",sans-serif;letter-spacing:.02em;color:#d9e5ef;opacity:0;animation:vdLogoText .55s ease 1.55s forwards;text-align:center}
+@media(max-width:650px){#vd-logo-intro .logo-name-main{font-size:22px}#vd-logo-intro .logo-name-sub{font-size:16px}#vd-logo-intro .intro-tagline{font-size:11px}}
