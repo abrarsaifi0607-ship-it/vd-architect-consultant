@@ -129,3 +129,12 @@ body.vd-logo-intro-active{overflow:hidden}
  #vd-logo-intro .logo-intro-stage{margin-right:0}
  #vd-logo-intro .intro-house-stage{margin-left:0}
 }
+
+/* Bring the logo and house closer as one compact centered mark */
+#vd-logo-intro .intro-showcase{gap:0}
+#vd-logo-intro .logo-intro-stage{margin-right:-68px}
+#vd-logo-intro .intro-house-stage{margin-left:-68px}
+@media(max-width:650px){
+ #vd-logo-intro .logo-intro-stage{margin-right:0}
+ #vd-logo-intro .intro-house-stage{margin-left:0}
+}
