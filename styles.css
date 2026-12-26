@@ -28,3 +28,15 @@
 @keyframes vdIntroProgress{to{width:100%}}
 body.vd-intro-active{overflow:hidden}
 @media(max-width:700px){.vd-intro-copy{top:9%;left:7%;right:7%}.vd-intro-copy h2{font-size:40px}#vd-intro-canvas{transform:scale(1.15);transform-origin:center 62%}}
+
+/* 3D extruded-style VD logo reveal */
+#vd-logo-intro{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#315878 0%,#102d50 58%,#061629 100%);color:#fff;opacity:1;visibility:visible;transition:opacity .7s ease,visibility .7s ease}
+#vd-logo-intro.vd-logo-intro-leave{opacity:0;visibility:hidden;pointer-events:none}
+.logo-intro-stage{width:min(48vw,280px);aspect-ratio:1;display:grid;place-items:center;perspective:850px;transform-style:preserve-3d}
+.logo-intro-stage img{display:block;width:100%;height:100%;object-fit:contain;transform-style:preserve-3d;backface-visibility:visible;filter:drop-shadow(0 22px 16px #0008) drop-shadow(0 0 22px #d5b17c55);animation:vdLogo3D 3.2s cubic-bezier(.2,.72,.22,1) both}
+#vd-logo-intro p{margin:0;color:#e0bd87;font:700 10px "DM Sans",sans-serif;letter-spacing:3px;text-align:center;opacity:0;animation:vdLogoText .5s ease 1.2s forwards}
+@keyframes vdLogo3D{0%{opacity:0;transform:rotateY(-75deg) rotateX(22deg) scale(.62) translateZ(-100px)}18%{opacity:1}55%{transform:rotateY(180deg) rotateX(8deg) scale(1.08) translateZ(35px)}100%{opacity:1;transform:rotateY(360deg) rotateX(0deg) scale(1) translateZ(0)}}
+@keyframes vdLogoText{to{opacity:1}}
+body.vd-logo-intro-active{overflow:hidden}
+@media(max-width:600px){.logo-intro-stage{width:min(68vw,250px)}#vd-logo-intro p{font-size:9px;letter-spacing:2px}}
+@media(prefers-reduced-motion:reduce){.logo-intro-stage img{animation:none;opacity:1;transform:none}#vd-logo-intro p{animation:none;opacity:1}}
