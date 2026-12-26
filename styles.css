@@ -215,3 +215,26 @@ body.vd-logo-intro-active{overflow:hidden}
 .page-hero p:last-child{color:#d4bd96;font-size:13px;letter-spacing:.5px}
 .about-page .intro{padding-top:70px}
 @media(max-width:650px){.page-hero{padding:75px 0 65px}.page-hero h1{font-size:48px}}
+
+
+/* Signature VD design journey — a distinctive editorial process section */
+.design-journey{position:relative;overflow:hidden;background:#f4f0e8;padding:105px 0 86px}
+.design-journey:before{content:"VD";position:absolute;right:-.025em;top:-.34em;font:700 clamp(240px,34vw,510px)/1 "Playfair Display",serif;color:rgba(16,45,80,.035);pointer-events:none}
+.journey-heading{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .7fr;gap:70px;align-items:end;margin-bottom:58px}
+.journey-heading h2{font:500 clamp(42px,5vw,66px)/1.08 "Playfair Display",serif;color:#102d50;margin:18px 0 0}
+.journey-heading h2 em{color:#ad824c;font-weight:500}
+.journey-heading>p{max-width:390px;margin:0 0 7px;color:#667487;font-size:13px;line-height:2}
+.journey-steps{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #c9b99f;border-bottom:1px solid #c9b99f}
+.journey-step{position:relative;min-height:270px;padding:30px 25px 27px;border-right:1px solid #d8cebd;transition:background .35s ease,transform .35s ease}
+.journey-step:first-child{border-left:1px solid #d8cebd}
+.journey-step:hover{background:#fffaf1;transform:translateY(-5px)}
+.journey-number{font:500 11px "DM Sans",sans-serif;letter-spacing:2px;color:#a17b4c}
+.journey-icon{display:grid;place-items:center;width:48px;height:48px;margin:30px 0 20px;border:1px solid #c8aa7c;border-radius:50%;font:27px "Playfair Display",serif;color:#ad824c}
+.journey-step h3{font:500 27px "Playfair Display",serif;color:#102d50;margin:0 0 10px}
+.journey-step p{font-size:12px;line-height:1.85;color:#697789;min-height:66px;margin:0 0 20px}
+.journey-step small{font:700 8px "DM Sans",sans-serif;letter-spacing:1.5px;color:#a17b4c}
+.journey-foot{position:relative;z-index:1;display:flex;justify-content:space-between;gap:20px;padding-top:20px;color:#8c7658;font:700 8px "DM Sans",sans-serif;letter-spacing:2px}
+.journey-foot b{font-size:13px;color:#ad824c;margin-left:8px}
+@media(max-width:800px){.journey-heading{grid-template-columns:1fr;gap:20px}.journey-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-step:nth-child(3){border-left:1px solid #d8cebd}.journey-step{border-bottom:1px solid #d8cebd}}
+@media(max-width:520px){.design-journey{padding:75px 0 60px}.journey-heading{margin-bottom:35px}.journey-steps{grid-template-columns:1fr}.journey-step{min-height:0;padding:24px 22px;border-left:1px solid #d8cebd;border-bottom:1px solid #d8cebd}.journey-step:first-child{border-bottom:1px solid #d8cebd}.journey-icon{margin:18px 0 14px}.journey-step p{min-height:0}.journey-foot{font-size:7px;letter-spacing:1.2px}}
+@media(prefers-reduced-motion:reduce){.journey-step{transition:none}}
