@@ -110,3 +110,13 @@ body.vd-logo-intro-active{overflow:hidden}
 /* Bring the VD mark and architectural model closer together */
 #vd-logo-intro .intro-showcase{gap:clamp(0px,.6vw,7px)}
 @media(max-width:650px){#vd-logo-intro .intro-showcase{gap:0}}
+
+/* Nearly join the logo and 3D house as one luxury composition */
+#vd-logo-intro .intro-showcase{gap:0}
+#vd-logo-intro .logo-intro-stage{margin-right:-22px}
+#vd-logo-intro .intro-house-stage{margin-left:-22px}
+@media(max-width:650px){
+ #vd-logo-intro .intro-showcase{gap:0}
+ #vd-logo-intro .logo-intro-stage{margin-right:0}
+ #vd-logo-intro .intro-house-stage{margin-left:0}
+}
