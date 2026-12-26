@@ -325,3 +325,31 @@ body.vd-logo-intro-active{overflow:hidden}
 .projects .project-gallery figure:hover img{transform:scale(1.045)}
 @media(max-width:760px){.home-projects{padding:75px 0}.home-project-heading{grid-template-columns:1fr;gap:18px}.home-project-grid{grid-template-columns:1fr 1fr}.home-project-feature{grid-column:1/-1;aspect-ratio:16/10}.home-project-card{min-height:210px}.about-principles{padding:75px 0}.about-principle-grid{grid-template-columns:1fr}.about-principle-grid article,.about-principle-grid article:first-child{border-left:1px solid rgba(16,45,80,.14);border-right:1px solid rgba(16,45,80,.14);border-bottom:1px solid rgba(16,45,80,.14)}.project-intro-strip{padding:65px 0 48px}}
 @media(max-width:480px){.home-project-grid{grid-template-columns:1fr}.home-project-feature{grid-column:auto}.home-project-card{aspect-ratio:16/11}.home-project-bottom,.project-strip-meta{align-items:flex-start;flex-direction:column;gap:12px}}
+
+
+/* Signature VD Style Finder — interactive project discovery */
+.style-finder{padding:0;background:#fff}
+.style-finder-shell{display:grid;grid-template-columns:.9fr 1.1fr;min-height:650px;background:#102d50}
+.style-finder-copy{position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:clamp(38px,6vw,82px);color:#fff;background:radial-gradient(ellipse at 15% 90%,rgba(213,177,124,.15),transparent 48%),linear-gradient(140deg,#102d50,#091b2e)}
+.style-finder-copy:after{content:"VD";position:absolute;right:-.08em;bottom:-.2em;font:700 clamp(210px,28vw,390px)/1 "Playfair Display",serif;color:rgba(255,255,255,.045);pointer-events:none}
+.style-finder-copy h2{position:relative;z-index:1;margin:20px 0;font:500 clamp(43px,5vw,68px)/1.06 "Playfair Display",serif}
+.style-finder-copy h2 em{color:#d5b477}
+.style-finder-copy>p:not(.eyebrow){position:relative;z-index:1;max-width:370px;color:#d7e0e9;font-size:13px;line-height:2}
+.style-finder-note{position:relative;z-index:1;display:grid;grid-template-columns:35px 1fr;gap:4px 12px;margin-top:48px;padding-top:20px;border-top:1px solid rgba(213,177,124,.42);color:#d5b477}
+.style-finder-note>span{grid-row:span 2;font:500 22px "Playfair Display",serif}
+.style-finder-note b{font:600 11px "DM Sans",sans-serif;letter-spacing:.5px;color:#f4ead8}
+.style-finder-note small{max-width:290px;font:400 10px/1.8 "DM Sans",sans-serif;color:#c5d0dc}
+.style-finder-form{display:flex;flex-direction:column;justify-content:center;gap:23px;padding:clamp(32px,5vw,70px);background:#fff}
+.style-finder-form label{display:flex;flex-direction:column;gap:9px;color:#102d50;font:600 11px "DM Sans",sans-serif}
+.style-finder-form select{width:100%;min-height:50px;padding:0 14px;border:1px solid #d8e0e8;border-radius:0;background:#fbfcfd;color:#102d50;font:400 12px "DM Sans",sans-serif}
+.style-finder-form select:focus{outline:2px solid rgba(176,139,85,.35);border-color:#b08b55}
+.style-finder-form .btn{align-self:flex-start;border:0;cursor:pointer}
+.style-finder-result{min-height:34px;margin:0;color:#53677e;font:500 11px/1.8 "DM Sans",sans-serif}
+.style-finder-privacy{color:#8a97a6;font:400 9px/1.7 "DM Sans",sans-serif}
+.vd-scroll-progress{position:fixed;z-index:9998;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#b58e59,#e6d0a7);box-shadow:0 0 10px rgba(213,177,124,.4);pointer-events:none}
+.vd-back-top{position:fixed;z-index:9997;right:24px;bottom:24px;width:46px;height:46px;border:1px solid rgba(213,177,124,.7);background:#102d50;color:#f4ead8;font:20px "DM Sans",sans-serif;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .25s}
+.vd-back-top.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+.vd-back-top:hover{background:#173e68}
+@media(max-width:760px){.style-finder-shell{grid-template-columns:1fr}.style-finder-copy{min-height:390px;padding:48px 30px}.style-finder-form{padding:38px 28px}.style-finder-note{margin-top:28px}}
+@media(max-width:440px){.style-finder-copy{min-height:350px}.vd-back-top{right:15px;bottom:15px;width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.vd-back-top{transition:none}}
