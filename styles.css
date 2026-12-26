@@ -106,3 +106,7 @@ body.vd-logo-intro-active{overflow:hidden}
 /* Tighten the gap between the VD logo and the 3D house */
 #vd-logo-intro .intro-showcase{gap:clamp(8px,2vw,24px)}
 @media(max-width:650px){#vd-logo-intro .intro-showcase{gap:0}}
+
+/* Bring the VD mark and architectural model closer together */
+#vd-logo-intro .intro-showcase{gap:clamp(0px,.6vw,7px)}
+@media(max-width:650px){#vd-logo-intro .intro-showcase{gap:0}}
