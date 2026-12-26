@@ -29,14 +29,33 @@
 body.vd-intro-active{overflow:hidden}
 @media(max-width:700px){.vd-intro-copy{top:9%;left:7%;right:7%}.vd-intro-copy h2{font-size:40px}#vd-intro-canvas{transform:scale(1.15);transform-origin:center 62%}}
 
-/* 3D extruded-style VD logo reveal */
-#vd-logo-intro{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#315878 0%,#102d50 58%,#061629 100%);color:#fff;opacity:1;visibility:visible;transition:opacity .7s ease,visibility .7s ease}
+/* 3D VD logo + architectural home reveal */
+#vd-logo-intro{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#315878 0%,#102d50 58%,#061629 100%);color:#fff;opacity:1;visibility:visible;transition:opacity .7s ease,visibility .7s ease}
 #vd-logo-intro.vd-logo-intro-leave{opacity:0;visibility:hidden;pointer-events:none}
-.logo-intro-stage{width:min(48vw,280px);aspect-ratio:1;display:grid;place-items:center;perspective:850px;transform-style:preserve-3d}
+.intro-showcase{width:min(940px,94vw);display:flex;align-items:center;justify-content:center;gap:clamp(18px,5vw,70px);perspective:1200px;transform-style:preserve-3d}
+.logo-intro-stage{width:min(30vw,270px);aspect-ratio:1;flex:0 1 270px;display:grid;place-items:center;perspective:850px;transform-style:preserve-3d}
+.intro-house-stage{width:min(48vw,440px);height:300px;flex:0 1 440px;position:relative;display:grid;place-items:center;perspective:1000px;transform-style:preserve-3d;animation:houseArrive 1.2s cubic-bezier(.2,.72,.22,1) .35s both}
+.intro-house{position:relative;width:280px;height:220px;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(3deg);filter:drop-shadow(0 24px 18px #0006);animation:houseFloat 3s ease-in-out 1.2s infinite}
+.house-front{position:absolute;left:45px;top:85px;width:175px;height:118px;background:linear-gradient(145deg,#f8f1e6,#d8d0c3);border:2px solid #fff9;transform:translateZ(42px);box-shadow:inset 0 0 22px #9a806233}
+.house-side{position:absolute;left:220px;top:85px;width:84px;height:118px;background:linear-gradient(120deg,#b6c3ce,#71869a);transform:skewY(-30deg) translateZ(0);transform-origin:left top;border:1px solid #ffffff55}
+.house-roof{position:absolute;z-index:3;left:27px;top:22px;width:235px;height:95px;background:linear-gradient(145deg,#d8b47c,#87613d);clip-path:polygon(50% 0,100% 48%,91% 60%,50% 20%,9% 60%,0 48%);filter:drop-shadow(0 8px 5px #0007);transform:translateZ(48px)}
+.house-window{position:absolute;top:25px;width:36px;height:43px;background:linear-gradient(135deg,#8bd0e7,#244b6b);border:4px solid #f9f4eb;box-shadow:0 0 12px #9be2ff55}
+.house-window:after{content:"";position:absolute;left:50%;top:0;height:100%;border-left:2px solid #f7f0e6}
+.house-window-left{left:15px}.house-window-right{right:15px}
+.house-window i{position:absolute;left:0;right:0;top:50%;border-top:2px solid #f7f0e6}
+.house-door{position:absolute;left:76px;bottom:0;width:32px;height:68px;background:linear-gradient(90deg,#68462f,#a77b50);border:3px solid #f8eee0;border-bottom:0}
+.house-door:after{content:"";position:absolute;right:5px;top:34px;width:4px;height:4px;border-radius:50%;background:#e6c27d}
+.house-balcony{position:absolute;left:8px;right:8px;top:75px;border-top:4px solid #c59a5b;box-shadow:0 5px 0 -1px #c59a5b}
+.side-window{position:absolute;left:22px;top:23px;width:38px;height:42px;background:linear-gradient(135deg,#8bd0e7,#244b6b);border:4px solid #e9e3d9}
+.house-base{position:absolute;left:35px;top:201px;width:205px;height:13px;background:#c59a5b;transform:translateZ(25px);border-radius:2px}
+.house-ground{position:absolute;bottom:22px;width:300px;height:30px;background:radial-gradient(ellipse,#8bb3c655,transparent 70%);transform:rotateX(70deg)}
+@keyframes houseArrive{from{opacity:0;transform:translateX(55px) rotateY(-35deg) scale(.72)}to{opacity:1;transform:translateX(0) rotateY(0) scale(1)}}
+@keyframes houseFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
 .logo-intro-stage img{display:block;width:100%;height:100%;object-fit:contain;transform-style:preserve-3d;backface-visibility:visible;filter:drop-shadow(0 22px 16px #0008) drop-shadow(0 0 22px #d5b17c55);animation:vdLogo3D 3.2s cubic-bezier(.2,.72,.22,1) both}
 #vd-logo-intro p{margin:0;color:#e0bd87;font:700 10px "DM Sans",sans-serif;letter-spacing:3px;text-align:center;opacity:0;animation:vdLogoText .5s ease 1.2s forwards}
 @keyframes vdLogo3D{0%{opacity:0;transform:rotateY(-75deg) rotateX(22deg) scale(.62) translateZ(-100px)}18%{opacity:1}55%{transform:rotateY(180deg) rotateX(8deg) scale(1.08) translateZ(35px)}100%{opacity:1;transform:rotateY(360deg) rotateX(0deg) scale(1) translateZ(0)}}
 @keyframes vdLogoText{to{opacity:1}}
 body.vd-logo-intro-active{overflow:hidden}
-@media(max-width:600px){.logo-intro-stage{width:min(68vw,250px)}#vd-logo-intro p{font-size:9px;letter-spacing:2px}}
-@media(prefers-reduced-motion:reduce){.logo-intro-stage img{animation:none;opacity:1;transform:none}#vd-logo-intro p{animation:none;opacity:1}}
+#vd-logo-intro .intro-tagline{font:500 9px "DM Sans",sans-serif;letter-spacing:2.5px;color:#c4d5e5;opacity:0;animation:vdLogoText .5s ease 1.6s forwards}
+@media(max-width:650px){.intro-showcase{flex-direction:column;gap:0}.logo-intro-stage{width:min(38vw,155px);flex-basis:auto}.intro-house-stage{width:92vw;height:220px;flex-basis:220px;transform:scale(.82);margin-top:-8px}.intro-house{transform:scale(.83) rotateY(-24deg) rotateX(3deg)}#vd-logo-intro p{font-size:9px;letter-spacing:2px}#vd-logo-intro .intro-tagline{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.logo-intro-stage img,.intro-house-stage,.intro-house{animation:none;opacity:1;transform:none}#vd-logo-intro p,#vd-logo-intro .intro-tagline{animation:none;opacity:1}}
