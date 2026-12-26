@@ -17,3 +17,24 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
  window.setTimeout(reveal,4600);
  splash.addEventListener('click',reveal,{once:true});
 })();
+
+/* VD Project Starter: build a client-reviewed WhatsApp project brief. */
+(function(){
+ const form=document.getElementById('vd-project-planner');
+ if(!form)return;
+ form.addEventListener('submit',function(event){
+  event.preventDefault();
+  const data=new FormData(form);
+  const lines=[
+   'Hello VD Architect & Consultant, I would like to discuss a project.',
+   '',
+   'Project type: '+(data.get('project')||'Not specified'),
+   'Plot / built-up area: '+(data.get('area')||'Not specified'),
+   'Floors: '+(data.get('floors')||'Not decided'),
+   'Priority: '+(data.get('priority')||'Not specified'),
+   'Name: '+(data.get('client')||'Not provided')
+  ];
+  const url='https://wa.me/919571114803?text='+encodeURIComponent(lines.join('\n'));
+  window.open(url,'_blank','noopener,noreferrer');
+ });
+})();
