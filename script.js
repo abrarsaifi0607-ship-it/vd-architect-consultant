@@ -88,3 +88,27 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
  top.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
  update();
 })();
+
+
+/* Filter the visual reference collection without hiding its honest context. */
+(function(){
+ const filters=[...document.querySelectorAll('.project-filter')];
+ const figures=[...document.querySelectorAll('.project-gallery figure[data-category]')];
+ const count=document.querySelector('.project-filter-count');
+ if(!filters.length||!figures.length)return;
+ filters.forEach(button=>button.addEventListener('click',()=>{
+  const selected=button.dataset.filter;
+  let visible=0;
+  figures.forEach(figure=>{
+   const show=selected==='all'||figure.dataset.category===selected;
+   figure.hidden=!show;
+   if(show)visible++;
+  });
+  filters.forEach(item=>{
+   const active=item===button;
+   item.classList.toggle('is-active',active);
+   item.setAttribute('aria-pressed',String(active));
+  });
+  if(count)count.textContent='Showing '+visible+' design reference'+(visible===1?'':'s')+(selected==='all'?'':' · '+selected);
+ }));
+})();
