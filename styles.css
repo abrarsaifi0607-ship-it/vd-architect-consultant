@@ -120,3 +120,12 @@ body.vd-logo-intro-active{overflow:hidden}
  #vd-logo-intro .logo-intro-stage{margin-right:0}
  #vd-logo-intro .intro-house-stage{margin-left:0}
 }
+
+/* Final tighter lock-up: overlap the logo and house slightly */
+#vd-logo-intro .intro-showcase{gap:0}
+#vd-logo-intro .logo-intro-stage{margin-right:-42px}
+#vd-logo-intro .intro-house-stage{margin-left:-42px}
+@media(max-width:650px){
+ #vd-logo-intro .logo-intro-stage{margin-right:0}
+ #vd-logo-intro .intro-house-stage{margin-left:0}
+}
