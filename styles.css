@@ -244,3 +244,17 @@ body.vd-logo-intro-active{overflow:hidden}
 .hero:after{content:"";position:absolute;z-index:1;top:50%;right:7%;width:min(39vw,510px);height:min(39vw,510px);transform:translateY(-50%);background:url("vd-logo-mark.png") center/contain no-repeat;opacity:.19;filter:drop-shadow(0 8px 28px rgba(0,0,0,.18));pointer-events:none}
 .hero-content,.hero-side{z-index:2}
 @media(max-width:700px){.hero:after{top:43%;right:-7%;width:min(78vw,350px);height:min(78vw,350px);opacity:.12}.hero-overlay{background:linear-gradient(90deg,rgba(8,30,55,.94),rgba(8,30,55,.66))}}
+
+
+/* Refined white-and-navy palette for the VD Design Journey */
+.design-journey{background:#ffffff}
+.design-journey:before{color:rgba(16,45,80,.045)}
+.journey-heading>p{color:#53677e}
+.journey-steps{border-top-color:rgba(16,45,80,.18);border-bottom-color:rgba(16,45,80,.18)}
+.journey-step{border-right-color:rgba(16,45,80,.14)}
+.journey-step:first-child{border-left-color:rgba(16,45,80,.14)}
+.journey-step:hover{background:#f3f7fb}
+.journey-step p{color:#5f7185}
+.journey-foot{color:#6c7d90}
+@media(max-width:800px){.journey-step:nth-child(3){border-left-color:rgba(16,45,80,.14)}.journey-step{border-bottom-color:rgba(16,45,80,.14)}}
+@media(max-width:520px){.journey-step,.journey-step:first-child{border-left-color:rgba(16,45,80,.14);border-bottom-color:rgba(16,45,80,.14)}}
