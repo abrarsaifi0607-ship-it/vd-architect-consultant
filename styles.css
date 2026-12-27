@@ -398,3 +398,13 @@ body.vd-logo-intro-active{overflow:hidden}
 .vd-qr-footer>a{display:block;padding:5px;background:#fff;border:1px solid #d5b477}
 .vd-qr-footer img{display:block;width:76px;height:76px}
 @media(max-width:600px){.vd-qr-contact{grid-template-columns:1fr;gap:20px}.vd-qr-image{justify-self:start}.vd-qr-footer{align-items:flex-start;justify-content:space-between}}
+
+
+/* Give the Project Starter and Style Finder distinct breathing room. */
+.project-planner{margin-bottom:clamp(68px,8vw,112px)}
+.style-finder{position:relative;margin-top:0}
+.style-finder:before{content:"";position:absolute;top:calc(clamp(68px,8vw,112px) / -2);left:50%;width:72px;height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#b58e59,transparent)}
+@media(max-width:760px){
+ .project-planner{margin-bottom:58px}
+ .style-finder:before{top:-29px;width:54px}
+}
