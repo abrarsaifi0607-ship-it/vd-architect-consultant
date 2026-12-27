@@ -380,3 +380,21 @@ body.vd-logo-intro-active{overflow:hidden}
 .project-filter-count{flex-basis:100%;margin:7px 0 0;color:#7b8998;font:500 9px "DM Sans",sans-serif;letter-spacing:1px;text-transform:uppercase}
 .project-gallery figure[hidden]{display:none!important}
 @media(max-width:700px){.vd-faq-heading{align-items:flex-start;flex-direction:column;gap:15px}.vd-faq-layout{grid-template-columns:1fr;gap:25px}.vd-faq-aside p{max-width:300px;margin:12px 0}.vd-faq-aside a{margin-top:5px}.vd-faq-mark{font-size:65px}.vd-faq-list summary{font-size:15px;min-height:66px}.project-filters{gap:7px}.project-filter{padding:10px 11px;font-size:8px}}
+
+
+/* Signature QR code placements — navy, white and champagne gold. */
+.vd-qr-contact{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;margin:34px 0 26px;padding:clamp(24px,4vw,42px);background:#f5f7fa;border:1px solid rgba(16,45,80,.13)}
+.vd-qr-copy h3{margin:12px 0;font:500 clamp(28px,3.5vw,42px)/1.12 "Playfair Display",serif;color:#102d50}
+.vd-qr-copy h3 em{color:#ad824c}
+.vd-qr-copy>p:not(.eyebrow){max-width:420px;margin:0;color:#65768a;font-size:12px;line-height:1.9}
+.vd-qr-copy>span{display:block;margin-top:18px;color:#9b7444;font:700 8px "DM Sans",sans-serif;letter-spacing:1.2px;overflow-wrap:anywhere}
+.vd-qr-image{display:flex;flex-direction:column;align-items:center;gap:9px;padding:12px;background:#fff;border:1px solid #d7c29f;text-decoration:none}
+.vd-qr-image img{display:block;width:clamp(132px,16vw,184px);height:auto;aspect-ratio:1;object-fit:contain}
+.vd-qr-image small{color:#9b7444;font:700 8px "DM Sans",sans-serif;letter-spacing:1.6px}
+.vd-qr-footer{display:flex;align-items:center;gap:16px;padding:20px 0 0;border-top:1px solid rgba(213,177,124,.35)}
+.vd-qr-footer>div{display:flex;flex-direction:column;gap:6px;max-width:180px}
+.vd-qr-footer b{color:#d5b477;font:700 8px/1.6 "DM Sans",sans-serif;letter-spacing:1.3px}
+.vd-qr-footer span{color:#c7d2df;font:400 10px/1.6 "DM Sans",sans-serif}
+.vd-qr-footer>a{display:block;padding:5px;background:#fff;border:1px solid #d5b477}
+.vd-qr-footer img{display:block;width:76px;height:76px}
+@media(max-width:600px){.vd-qr-contact{grid-template-columns:1fr;gap:20px}.vd-qr-image{justify-self:start}.vd-qr-footer{align-items:flex-start;justify-content:space-between}}
