@@ -424,3 +424,68 @@ body.vd-logo-intro-active{overflow:hidden}
 .building-plinth{position:absolute;left:40px;bottom:0;width:246px;height:13px;background:linear-gradient(90deg,#80603b,#e5c991 45%,#80603b);transform:translateZ(25px);box-shadow:0 5px 10px rgba(0,0,0,.3)}
 @media(max-width:650px){.intro-building-stage{width:92vw;height:220px;flex-basis:220px;transform:scale(.82);margin-top:-8px}.intro-building{transform:scale(.82) rotateY(-22deg) rotateX(2deg)}}
 @media(prefers-reduced-motion:reduce){.intro-building-stage,.intro-building{animation:none;opacity:1;transform:none}}
+
+
+/* VD premium identity refinement — retain the approved original logo artwork. */
+.header .logo{gap:14px;min-width:245px}
+.header .logo-symbol,.site-header .brand-mark{
+ width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 3px 5px rgba(16,45,80,.12));
+}
+.header .logo-copy{position:relative;gap:5px;letter-spacing:1.65px}
+.header .logo-copy:after{content:"";display:block;width:34px;height:1px;background:linear-gradient(90deg,#b68a4c,rgba(182,138,76,0));margin-top:2px}
+.header .logo-copy b{font-size:12px;letter-spacing:1.65px}
+.header .logo-copy small{font-size:8px;letter-spacing:2.45px}
+.footer-logo .logo-symbol{width:54px;height:54px;filter:drop-shadow(0 3px 7px rgba(0,0,0,.18))}
+.footer-logo .logo-copy{letter-spacing:1.7px}
+@media(max-width:720px){
+ .header .logo{min-width:0;gap:10px}
+ .header .logo-symbol{width:47px;height:47px}
+ .header .logo-copy b{font-size:10px;letter-spacing:1.2px}
+ .header .logo-copy small{font-size:7px;letter-spacing:1.8px}
+}
+
+/* A calmer, architectural opening: generous space, one focal composition. */
+#vd-logo-intro{
+ background:
+  radial-gradient(ellipse at 50% 43%,rgba(54,82,108,.42),transparent 48%),
+  linear-gradient(135deg,#071a2e 0%,#102d50 52%,#081b30 100%);
+}
+#vd-logo-intro:before{border-color:rgba(213,180,126,.42);inset:30px}
+#vd-logo-intro:after{border-color:rgba(213,180,126,.14);inset:38px}
+#vd-logo-intro .intro-showcase{
+ gap:clamp(12px,2.2vw,34px);
+ align-items:center;
+ transform:translateY(-2vh);
+}
+#vd-logo-intro .logo-intro-stage{
+ margin:0!important;
+ filter:drop-shadow(0 14px 24px rgba(0,0,0,.28));
+}
+#vd-logo-intro .logo-intro-stage img{
+ width:min(25vw,310px);height:auto;object-fit:contain;
+}
+#vd-logo-intro .intro-house-stage{
+ margin:0!important;
+ filter:drop-shadow(0 18px 28px rgba(0,0,0,.3));
+}
+#vd-logo-intro .logo-full-name{
+ margin-top:clamp(12px,2.2vh,24px);
+ padding-top:18px;
+ border-top:1px solid rgba(213,180,126,.38);
+ min-width:min(460px,72vw);
+}
+#vd-logo-intro .logo-name-main{letter-spacing:.30em}
+#vd-logo-intro .logo-name-sub{letter-spacing:.20em}
+#vd-logo-intro .intro-tagline{letter-spacing:.19em;color:#e2c99f}
+@media(max-width:650px){
+ #vd-logo-intro:before{inset:14px}
+ #vd-logo-intro:after{inset:20px}
+ #vd-logo-intro .intro-showcase{gap:0;transform:translateY(-1vh);flex-direction:column}
+ #vd-logo-intro .logo-intro-stage img{width:min(46vw,210px)}
+ #vd-logo-intro .intro-house-stage{transform:scale(.88);margin-top:-12px!important}
+ #vd-logo-intro .logo-full-name{min-width:78vw;margin-top:4px;padding-top:12px}
+ #vd-logo-intro .intro-tagline{letter-spacing:.12em}
+}
+@media(prefers-reduced-motion:reduce){
+ #vd-logo-intro .intro-showcase,#vd-logo-intro .logo-intro-stage,#vd-logo-intro .intro-house-stage{animation:none!important;transition:none!important}
+}
